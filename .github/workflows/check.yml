@@ -1,0 +1,50 @@
+name: Check BC Parks availability
+
+on:
+  schedule:
+    - cron: '*/10 * * * *'   # every 10 minutes (GitHub may run it a few minutes late)
+  workflow_dispatch:
+    inputs:
+      full_scan:
+        description: 'Force a full 90-day scan of every park'
+        type: boolean
+        default: false
+  push:
+    paths: ['watches.json']   # check right away when you add an alert
+
+permissions:
+  contents: write
+
+concurrency:
+  group: availability-check
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Check availability
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          FORCE_FULL_SCAN: ${{ inputs.full_scan && '1' || '' }}
+        run: node scripts/check.mjs
+
+      - name: Save results
+        run: |
+          git config user.name  "bcparks-finder bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "No changes."
+          else
+            git commit -m "Update availability [skip ci]"
+            git pull --rebase --autostash || true
+            git push
+          fi

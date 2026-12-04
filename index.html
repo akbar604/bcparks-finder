@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>BC Parks Finder</title>
+<meta name="theme-color" content="#1f4d3a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Parks Finder">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+<style>
+  :root {
+    --forest: #1f4d3a; --moss: #3d7a5c; --sage: #e6efe9; --sand: #f6f3ec;
+    --ink: #1d2420; --muted: #5d6b63; --line: #d7ded9; --sun: #e0a526; --red: #b54a3c;
+    --card: #fff; --radius: 14px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --sage: #20302a; --sand: #141a17; --ink: #e7ece9; --muted: #9aa8a0; --line: #2f3d36; --card: #1b2420; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 16px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+         background: var(--sand); color: var(--ink); padding-bottom: env(safe-area-inset-bottom); }
+  header { background: var(--forest); color: #fff; padding: calc(14px + env(safe-area-inset-top)) 16px 14px; }
+  header h1 { margin: 0; font-size: 1.25rem; letter-spacing: .2px; }
+  header p { margin: 2px 0 0; opacity: .85; font-size: .85rem; }
+  main { max-width: 820px; margin: 0 auto; padding: 12px; }
+  .panel { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px; margin-bottom: 12px; }
+  .row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  .row > * { flex: 1 1 auto; }
+  label { font-size: .8rem; color: var(--muted); display: block; margin-bottom: 3px; }
+  input, select, button { font: inherit; color: inherit; }
+  input[type=text], input[type=date], input[type=number], input[type=password], select {
+    width: 100%; padding: 9px 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--card); }
+  button { border: 0; border-radius: 10px; padding: 9px 14px; background: var(--moss); color: #fff; cursor: pointer; white-space: nowrap; }
+  button.secondary { background: var(--sage); color: var(--ink); }
+  button.ghost { background: transparent; color: var(--moss); padding: 6px 8px; }
+  button.danger { background: transparent; color: var(--red); padding: 6px 8px; }
+  button:disabled { opacity: .5; cursor: default; }
+  a.btn { display: inline-block; text-decoration: none; border-radius: 10px; padding: 7px 12px; background: var(--moss); color: #fff; font-size: .9rem; }
+  a.btn.secondary { background: var(--sage); color: var(--ink); }
+  .loc { font-size: .9rem; color: var(--muted); margin-top: 8px; }
+  .radius { display: flex; align-items: center; gap: 10px; margin-top: 10px; }
+  .radius input { flex: 1; accent-color: var(--moss); }
+  .tabs { display: flex; gap: 6px; margin: 4px 0 12px; position: sticky; top: 0; z-index: 500; background: var(--sand); padding: 6px 0; }
+  .tabs button { flex: 1; background: var(--card); color: var(--ink); border: 1px solid var(--line); }
+  .tabs button.active { background: var(--forest); color: #fff; border-color: var(--forest); }
+  .count { font-size: .75rem; opacity: .8; margin-left: 4px; }
+  #map { height: 260px; border-radius: var(--radius); border: 1px solid var(--line); margin-bottom: 12px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 14px; margin-bottom: 10px; }
+  .card h3 { margin: 0; font-size: 1.05rem; }
+  .meta { color: var(--muted); font-size: .85rem; }
+  .badge { display: inline-block; font-size: .75rem; padding: 2px 8px; border-radius: 99px; font-weight: 600; }
+  .badge.ok { background: #d6f0df; color: #17603a; } .badge.no { background: #f2e3df; color: #8a3a2e; }
+  .badge.wait { background: #f6ecd2; color: #7a5a10; }
+  @media (prefers-color-scheme: dark) { .badge.ok { background: #1d4a33; color: #b8ecc9; } .badge.no { background: #4a2a24; color: #f0c7bd; } .badge.wait { background: #4a3d1c; color: #f0dca8; } }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; }
+  .chip { font-size: .8rem; background: var(--sage); border-radius: 99px; padding: 3px 9px; }
+  .actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; align-items: center; }
+  details summary { cursor: pointer; color: var(--moss); font-size: .9rem; margin-top: 6px; }
+  .cg { display: flex; justify-content: space-between; font-size: .88rem; padding: 4px 0; border-bottom: 1px dashed var(--line); }
+  .notice { background: var(--sage); border-radius: var(--radius); padding: 10px 12px; font-size: .9rem; margin-bottom: 12px; }
+  .notice.warn { background: #f6ecd2; color: #5b4510; }
+  @media (prefers-color-scheme: dark) { .notice.warn { background: #3d331a; color: #f0dca8; } }
+  .empty { text-align: center; color: var(--muted); padding: 24px 8px; }
+  dialog { border: 0; border-radius: var(--radius); padding: 0; width: min(520px, 94vw); background: var(--card); color: var(--ink); }
+  dialog::backdrop { background: rgba(0,0,0,.45); }
+  dialog form { padding: 16px; }
+  dialog h2 { margin: 0 0 10px; font-size: 1.1rem; }
+  .field { margin-bottom: 10px; }
+  .cgpick { display: flex; flex-wrap: wrap; gap: 6px; }
+  .cgpick label { display: inline-flex; gap: 6px; align-items: center; background: var(--sage); color: var(--ink); padding: 5px 10px; border-radius: 99px; font-size: .85rem; margin: 0; }
+  .hidden { display: none !important; }
+  .small { font-size: .8rem; color: var(--muted); }
+  code { background: var(--sage); padding: 1px 5px; border-radius: 5px; font-size: .85em; word-break: break-all; }
+  footer { text-align: center; font-size: .75rem; color: var(--muted); padding: 16px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>🏕️ BC Parks Finder</h1>
+  <p>Campsites and day-use passes near you, with cancellation alerts</p>
+</header>
+
+<main>
+  <section class="panel">
+    <div class="row">
+      <button id="btnLocate">📍 Use my location</button>
+      <form id="placeForm" style="flex: 2 1 260px; margin:0; display:flex; gap:8px">
+        <input type="text" id="placeInput" placeholder="…or type a BC town (e.g. Kamloops)" aria-label="Town or address">
+        <button class="secondary" style="flex:0 0 auto">Go</button>
+      </form>
+    </div>
+    <div class="loc" id="locText">No location yet.</div>
+    <div class="radius">
+      <label for="radius" style="margin:0; white-space:nowrap">Radius</label>
+      <input type="range" id="radius" min="25" max="500" step="25" value="200">
+      <strong id="radiusVal">200 km</strong>
+    </div>
+  </section>
+
+  <section class="panel" id="datePanel">
+    <div class="row">
+      <div style="flex:2 1 160px"><label for="fArrival">Arrival date (optional)</label><input type="date" id="fArrival"></div>
+      <div style="flex:1 1 90px"><label for="fNights">Nights</label>
+        <select id="fNights"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option></select></div>
+      <div style="flex:0 0 auto; align-self:flex-end"><button class="secondary" id="btnClearDate">Any dates</button></div>
+    </div>
+    <div class="small" style="margin-top:6px">Leave the date empty to see every park with any open nights in the next 90 days.</div>
+  </section>
+
+  <div id="dataNotice" class="notice hidden"></div>
+
+  <nav class="tabs" role="tablist">
+    <button class="active" data-tab="camping">Camping<span class="count" id="cCamp"></span></button>
+    <button data-tab="dayuse">Day-use<span class="count" id="cDay"></span></button>
+    <button data-tab="alerts">Alerts<span class="count" id="cAlerts"></span></button>
+  </nav>
+
+  <div id="map"></div>
+
+  <section id="tab-camping"></section>
+  <section id="tab-dayuse" class="hidden"></section>
+  <section id="tab-alerts" class="hidden"></section>
+</main>
+
+<footer>
+  Availability comes from camping.bcparks.ca, scanned every 6 hours (alerts every ~10 minutes). Always confirm on the official site before you travel.
+  Not affiliated with BC Parks.
+</footer>
+
+<!-- Camping alert dialog -->
+<dialog id="dlgCamp">
+  <form method="dialog" id="campForm">
+    <h2 id="campTitle">Alert me</h2>
+    <div class="row">
+      <div class="field" style="flex:2 1 160px"><label for="aArrival">Arrival date</label><input type="date" id="aArrival" required></div>
+      <div class="field" style="flex:1 1 80px"><label for="aNights">Nights</label><input type="number" id="aNights" min="1" max="14" value="2" required></div>
+      <div class="field" style="flex:1 1 120px"><label for="aFlex">Flexible by (days)</label><input type="number" id="aFlex" min="0" max="14" value="0"></div>
+    </div>
+    <div class="field"><label>Campgrounds (none selected = any)</label><div class="cgpick" id="aCgs"></div></div>
+    <p class="small">You'll get a push notification when a site opens up for these nights, whether from a cancellation or newly released dates.</p>
+    <div class="actions" style="justify-content:flex-end">
+      <button class="secondary" value="cancel" formnovalidate>Cancel</button>
+      <button value="ok" id="campSave">Add alert</button>
+    </div>
+  </form>
+</dialog>
+
+<!-- Day-use reminder dialog -->
+<dialog id="dlgDay">
+  <form method="dialog" id="dayForm">
+    <h2 id="dayTitle">Remind me</h2>
+    <div class="field"><label for="dDate">Visit date</label><input type="date" id="dDate" required></div>
+    <p class="small">Passes are released at 7:00 am two days before your visit. You'll get a push notification just before they open.</p>
+    <div class="actions" style="justify-content:flex-end">
+      <button class="secondary" value="cancel" formnovalidate>Cancel</button>
+      <button value="ok">Add reminder</button>
+    </div>
+  </form>
+</dialog>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>

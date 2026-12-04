@@ -1,0 +1,26 @@
+{
+ "note": "Day-use pass locations. Coordinates are approximate trailhead/parking lot locations. Seasons from bcparks.ca/reservations/day-use-passes (checked Dec 2026) - update when BC Parks announces new dates.",
+ "bookingUrl": "https://reserve.bcparks.ca/dayuse/",
+ "infoUrl": "https://bcparks.ca/reservations/day-use-passes/",
+ "release": "Passes are released online at 7:00 am Pacific, two days before the visit date.",
+ "facilities": [
+  { "id": "joffre", "park": "Joffre Lakes Park", "name": "Joffre Lakes", "lat": 50.3693, "lng": -122.4986,
+    "season": "summer", "seasonText": "May 11 - Oct 25 (2026 season), daily", "pass": "Trail pass per person (12 and under free with a parent), any time of day" },
+  { "id": "garibaldi-diamond-head", "park": "Garibaldi Park", "name": "Diamond Head trailhead", "lat": 49.7598, "lng": -123.0480,
+    "season": "summer", "seasonText": "Jun 12 - Oct 12 (2026 season), Fri-Mon and holidays", "pass": "Vehicle pass, any time of day" },
+  { "id": "garibaldi-rubble-creek", "park": "Garibaldi Park", "name": "Rubble Creek trailhead (Garibaldi Lake)", "lat": 49.9586, "lng": -123.1209,
+    "season": "summer", "seasonText": "Jun 12 - Oct 12 (2026 season), Fri-Mon and holidays", "pass": "Vehicle pass, any time of day" },
+  { "id": "garibaldi-cheakamus", "park": "Garibaldi Park", "name": "Cheakamus Lake trailhead", "lat": 50.0560, "lng": -122.9350,
+    "season": "summer", "seasonText": "Daily Jun 13 - Sep 7; Fri-Mon and holidays Sep 8 - Oct 12 (2026 season)", "pass": "Vehicle pass, AM (before 1 pm) or PM" },
+  { "id": "golden-ears-boat-launch", "park": "Golden Ears Park", "name": "Alouette Lake boat launch", "lat": 49.2905, "lng": -122.4745,
+    "season": "summer", "seasonText": "May 15 - Sep 7 (2026 season), Fri-Mon and holidays", "pass": "Vehicle pass, any time of day" },
+  { "id": "golden-ears-south-beach", "park": "Golden Ears Park", "name": "Alouette Lake South Beach", "lat": 49.2875, "lng": -122.4750,
+    "season": "summer", "seasonText": "May 15 - Sep 7 (2026 season), Fri-Mon and holidays", "pass": "Vehicle pass, AM or PM; not needed after 3:30 pm" },
+  { "id": "golden-ears-gold-creek", "park": "Golden Ears Park", "name": "Gold Creek", "lat": 49.3450, "lng": -122.4620,
+    "season": "summer", "seasonText": "May 15 - Sep 7 (2026 season), Fri-Mon and holidays", "pass": "Vehicle pass, AM or PM; not needed after 3:30 pm" },
+  { "id": "golden-ears-west-canyon", "park": "Golden Ears Park", "name": "West Canyon", "lat": 49.3370, "lng": -122.4690,
+    "season": "summer", "seasonText": "May 15 - Sep 7 (2026 season), Fri-Mon and holidays", "pass": "Vehicle pass, AM or PM; not needed after 3:30 pm" },
+  { "id": "mount-seymour", "park": "Mount Seymour Park", "name": "Mount Seymour (lots P1 and Lower P5)", "lat": 49.3664, "lng": -122.9483,
+    "season": "winter", "seasonText": "Winter season (last season: daily over the holidays, then weekends and holidays to late March). 2026/27 dates not yet posted.", "pass": "Vehicle pass, AM (7 am - 12 pm) or PM (12 - 4 pm)" }
+ ]
+}
