@@ -1,0 +1,2514 @@
+{
+ "builtAt": "2026-12-04T02:54:35.278Z",
+ "parks": [
+  {
+   "id": -2147483648,
+   "rootMapId": -2147483361,
+   "name": "Akamina-Kishinena",
+   "fullName": "Akamina-Kishinena Provincial Park",
+   "url": "https://bcparks.ca/akamina-kishinena-park/",
+   "lat": 49.032994,
+   "lng": -114.178072,
+   "campsites": false,
+   "resourceCategoryIds": [
+    -2147483641
+   ],
+   "maps": {}
+  },
+  {
+   "id": -2147483647,
+   "rootMapId": -2147483648,
+   "name": "Alice Lake",
+   "fullName": "Alice Lake Provincial Park",
+   "url": "https://bcparks.ca/alice-lake-park/",
+   "lat": 49.7822,
+   "lng": -123.117494,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648,
+    -2147483644
+   ],
+   "maps": {
+    "-2147483646": "B (Sites 56-96)",
+    "-2147483645": "Walk-In",
+    "-2147483644": "Group Sites",
+    "-2147483647": "A (Sites 1-55)",
+    "-2147483648": "Alice Lake"
+   }
+  },
+  {
+   "id": -2147483497,
+   "rootMapId": -2147483306,
+   "name": "Allison Lake",
+   "fullName": "Allison Lake Provincial Park",
+   "url": "https://bcparks.ca/allison-lake-park/",
+   "lat": 49.682479,
+   "lng": -120.603146,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648
+   ],
+   "maps": {
+    "-2147483306": "Allison Lake"
+   }
+  },
+  {
+   "id": -2147483646,
+   "rootMapId": -2147483643,
+   "name": "Bamberton",
+   "fullName": "Bamberton Provincial Park",
+   "url": "https://bcparks.ca/bamberton-park/",
+   "lat": 48.6059159999999,
+   "lng": -123.526777,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648
+   ],
+   "maps": {
+    "-2147483643": "Bamberton",
+    "-2147483642": "Sites 1-48"
+   }
+  },
+  {
+   "id": -2147483645,
+   "rootMapId": -2147483641,
+   "name": "Bear Creek",
+   "fullName": "Bear Creek Provincial Park",
+   "url": "https://bcparks.ca/bear-creek-park/",
+   "lat": 49.928836,
+   "lng": -119.516802,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648,
+    -2147483647
+   ],
+   "maps": {
+    "-2147483640": "Sites 1-122",
+    "-2147483639": "Sites 123-143",
+    "-2147483641": "Bear Creek"
+   }
+  },
+  {
+   "id": -2147483644,
+   "rootMapId": -2147483637,
+   "name": "Beatton",
+   "fullName": "Beatton Provincial Park",
+   "url": "https://bcparks.ca/beatton-park/",
+   "lat": 56.326236,
+   "lng": -120.943283,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648,
+    -2147483640
+   ],
+   "maps": {
+    "-2147483637": "Beatton"
+   }
+  },
+  {
+   "id": -2147483643,
+   "rootMapId": -2147483636,
+   "name": "Beaumont",
+   "fullName": "Beaumont Provincial Park",
+   "url": "https://bcparks.ca/beaumont-park/",
+   "lat": 54.057282,
+   "lng": -124.615773,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648
+   ],
+   "maps": {
+    "-2147483636": "Beaumont"
+   }
+  },
+  {
+   "id": -2147483493,
+   "rootMapId": -2147483271,
+   "name": "Beaver Creek",
+   "fullName": "Beaver Creek Provincial Park",
+   "url": "https://bcparks.ca/beaver-creek-park/",
+   "lat": 49.0615409999999,
+   "lng": -117.6116,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648
+   ],
+   "maps": {
+    "-2147483271": "Beaver Creek",
+    "-2147483270": "Campground"
+   }
+  },
+  {
+   "id": -2147483642,
+   "rootMapId": -2147483635,
+   "name": "Berg Lake Trail",
+   "fullName": "Berg Lake Trail",
+   "url": "https://bcparks.ca/mount-robson-park/",
+   "lat": 53.050806,
+   "lng": -119.361587,
+   "campsites": false,
+   "resourceCategoryIds": [
+    -2147483642
+   ],
+   "maps": {}
+  },
+  {
+   "id": -2147483641,
+   "rootMapId": -2147483634,
+   "name": "Big Bar Lake",
+   "fullName": "Big Bar Lake Provincial Park",
+   "url": "https://bcparks.ca/big-bar-lake-park/",
+   "lat": 51.311037,
+   "lng": -121.814534,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648
+   ],
+   "maps": {
+    "-2147483632": "Upper Campground",
+    "-2147483633": "Lakeshore Campground",
+    "-2147483634": "Big Bar Lake"
+   }
+  },
+  {
+   "id": -2147483640,
+   "rootMapId": -2147483631,
+   "name": "Birkenhead Lake",
+   "fullName": "Birkenhead Lake Provincial Park",
+   "url": "https://bcparks.ca/birkenhead-lake-park/",
+   "lat": 50.5780939999999,
+   "lng": -122.741801,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648
+   ],
+   "maps": {
+    "-2147483631": "Birkenhead Lake"
+   }
+  },
+  {
+   "id": -2147483639,
+   "rootMapId": -2147483630,
+   "name": "Blanket Creek",
+   "fullName": "Blanket Creek Provincial Park",
+   "url": "https://bcparks.ca/blanket-creek-park/",
+   "lat": 50.832953,
+   "lng": -118.083012,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648,
+    -2147483644
+   ],
+   "maps": {
+    "-2147483629": "Campground",
+    "-2147483628": "Group Sites",
+    "-2147483630": "Blanket Creek"
+   }
+  },
+  {
+   "id": -2147483638,
+   "rootMapId": -2147483362,
+   "name": "Bowron Lake",
+   "fullName": "Bowron Lake Provincial Park",
+   "url": "https://bcparks.ca/bowron-lake-park/",
+   "lat": 53.174024,
+   "lng": -121.011214,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648,
+    -2147483632,
+    -2147483631
+   ],
+   "maps": {
+    "-2147483627": "Bowron Lake Campground",
+    "-2147483366": "Bowron Canoe Circuit",
+    "-2147483362": "Bowron Lake"
+   }
+  },
+  {
+   "id": -2147483636,
+   "rootMapId": -2147483624,
+   "name": "Bromley Rock",
+   "fullName": "Bromley Rock Provincial Park",
+   "url": "https://bcparks.ca/bromley-rock-park/",
+   "lat": 49.4140689999999,
+   "lng": -120.262372,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648
+   ],
+   "maps": {
+    "-2147483624": "Bromley Rock"
+   }
+  },
+  {
+   "id": -2147483635,
+   "rootMapId": -2147483360,
+   "name": "Bugaboo",
+   "fullName": "Bugaboo - Backcountry Camping",
+   "url": "https://bcparks.ca/bugaboo-park/",
+   "lat": 50.794469,
+   "lng": -116.807886,
+   "campsites": false,
+   "resourceCategoryIds": [
+    -2147483641
+   ],
+   "maps": {}
+  },
+  {
+   "id": -2147483634,
+   "rootMapId": -2147483367,
+   "name": "Cape Scott",
+   "fullName": "Cape Scott Provincial Park",
+   "url": "https://bcparks.ca/cape-scott-park/",
+   "lat": 50.831859,
+   "lng": -128.133739,
+   "campsites": false,
+   "resourceCategoryIds": [
+    -2147483641
+   ],
+   "maps": {}
+  },
+  {
+   "id": -2147483632,
+   "rootMapId": -2147483623,
+   "name": "Carp Lake",
+   "fullName": "Carp Lake Provincial Park",
+   "url": "https://bcparks.ca/carp-lake-park/",
+   "lat": 54.720956,
+   "lng": -123.447094,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648,
+    -2147483645
+   ],
+   "maps": {
+    "-2147483268": "Sites 43-77",
+    "-2147483267": "Sites 1-41",
+    "-2147483623": "Carp Lake",
+    "-2147483269": "Kettle Bay"
+   }
+  },
+  {
+   "id": -2147483630,
+   "rootMapId": -2147483276,
+   "name": "Cathedral",
+   "fullName": "Cathedral Provincial Park",
+   "url": "https://bcparks.ca/cathedral-park/",
+   "lat": 49.0818039999999,
+   "lng": -120.156291,
+   "campsites": false,
+   "resourceCategoryIds": [
+    -2147483642,
+    -2147483641
+   ],
+   "maps": {}
+  },
+  {
+   "id": -2147483629,
+   "rootMapId": -2147483622,
+   "name": "Champion Lakes",
+   "fullName": "Champion Lakes Provincial Park",
+   "url": "https://bcparks.ca/champion-lakes-park/",
+   "lat": 49.184088,
+   "lng": -117.623864,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648
+   ],
+   "maps": {
+    "-2147483621": "Campground",
+    "-2147483622": "Champion Lakes"
+   }
+  },
+  {
+   "id": -2147483628,
+   "rootMapId": -2147483620,
+   "name": "Charlie Lake",
+   "fullName": "Charlie Lake Provincial Park",
+   "url": "https://bcparks.ca/charlie-lake-park/",
+   "lat": 56.308185,
+   "lng": -120.995059,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648,
+    -2147483640
+   ],
+   "maps": {
+    "-2147483620": "Charlie Lake"
+   }
+  },
+  {
+   "id": -2147483626,
+   "rootMapId": -2147483613,
+   "name": "Conkle Lake",
+   "fullName": "Conkle Lake Provincial Park",
+   "url": "https://bcparks.ca/conkle-lake-park/",
+   "lat": 49.171051,
+   "lng": -119.101725,
+   "campsites": false,
+   "resourceCategoryIds": [
+    -2147483644
+   ],
+   "maps": {}
+  },
+  {
+   "id": -2147483625,
+   "rootMapId": -2147483612,
+   "name": "Cowichan River",
+   "fullName": "Cowichan River Provincial Park",
+   "url": "https://bcparks.ca/cowichan-river-park/",
+   "lat": 48.780249,
+   "lng": -123.917426,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648,
+    -2147483644
+   ],
+   "maps": {
+    "-2147483612": "Cowichan River"
+   }
+  },
+  {
+   "id": -2147483624,
+   "rootMapId": -2147483611,
+   "name": "Crooked River",
+   "fullName": "Crooked River Provincial Park",
+   "url": "https://bcparks.ca/crooked-river-park/",
+   "lat": 54.473227,
+   "lng": -122.671324,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648
+   ],
+   "maps": {
+    "-2147483611": "Crooked River"
+   }
+  },
+  {
+   "id": -2147483623,
+   "rootMapId": -2147483610,
+   "name": "Cultus Lake",
+   "fullName": "Cultus Lake Provincial Park",
+   "url": "https://bcparks.ca/cultus-lake-park/",
+   "lat": 49.045897,
+   "lng": -121.977774,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648,
+    -2147483645,
+    -2147483644
+   ],
+   "maps": {
+    "-2147483604": "Group Sites",
+    "-2147483605": "Maple Bay Cabins",
+    "-2147483609": "Entrance Bay",
+    "-2147483608": "Clear Creek",
+    "-2147483607": "Delta Grove",
+    "-2147483606": "Maple Bay",
+    "-2147483610": "Cultus Lake"
+   }
+  },
+  {
+   "id": -2147483622,
+   "rootMapId": -2147483356,
+   "name": "Desolation Sound Marine",
+   "fullName": "Desolation Sound Marine Park",
+   "url": "https://bcparks.ca/desolation-sound-marine-park/",
+   "lat": 50.078246,
+   "lng": -124.733839,
+   "campsites": false,
+   "resourceCategoryIds": [
+    -2147483641
+   ],
+   "maps": {}
+  },
+  {
+   "id": -2147483621,
+   "rootMapId": -2147483355,
+   "name": "Dionisio Point",
+   "fullName": "Dionisio Point Provincial Park",
+   "url": "https://bcparks.ca/dionisio-point-park/",
+   "lat": 49.007371,
+   "lng": -123.574056,
+   "campsites": false,
+   "resourceCategoryIds": [
+    -2147483641
+   ],
+   "maps": {}
+  },
+  {
+   "id": -2147483620,
+   "rootMapId": -2147483354,
+   "name": "Discovery Island Marine",
+   "fullName": "Discovery Island Marine Park",
+   "url": "https://bcparks.ca/discovery-island-marine-park/",
+   "lat": 48.424041,
+   "lng": -123.236741,
+   "campsites": false,
+   "resourceCategoryIds": [
+    -2147483641
+   ],
+   "maps": {}
+  },
+  {
+   "id": -2147483619,
+   "rootMapId": -2147483603,
+   "name": "Dry Gulch",
+   "fullName": "Dry Gulch Provincial Park",
+   "url": "https://bcparks.ca/dry-gulch-park/",
+   "lat": 50.58602,
+   "lng": -116.035596,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648
+   ],
+   "maps": {
+    "-2147483602": "Campground",
+    "-2147483603": "Dry Gulch"
+   }
+  },
+  {
+   "id": -2147483618,
+   "rootMapId": -2147483601,
+   "name": "E. C. Manning",
+   "fullName": "E. C. Manning Provincial Park",
+   "url": "https://bcparks.ca/ec-manning-park/",
+   "lat": 49.114511,
+   "lng": -120.856552,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648,
+    -2147483647,
+    -2147483644,
+    -2147483642,
+    -2147483641
+   ],
+   "maps": {
+    "-2147483318": "Lightning Lake FCFS",
+    "-2147483594": "Group Sites",
+    "-2147483600": "Lightning Lake",
+    "-2147483317": "Lone Duck 1 FCFS",
+    "-2147483596": "Mule Deer Campground",
+    "-2147483597": "Coldspring Campground",
+    "-2147483353": "E.C. Manning Backcountry Registration",
+    "-2147483272": "Backcountry Reservation",
+    "-2147483595": "Hampton Campground",
+    "-2147483599": "Lightning Lake - Large Loop",
+    "-2147483598": "Lightning Lake B",
+    "-2147483601": "E.C. Manning"
+   }
+  },
+  {
+   "id": -2147483617,
+   "rootMapId": -2147483593,
+   "name": "Elk Falls",
+   "fullName": "Elk Falls Provincial Park",
+   "url": "https://bcparks.ca/elk-falls-park/",
+   "lat": 50.037745,
+   "lng": -125.306988,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648
+   ],
+   "maps": {
+    "-2147483592": "Campground",
+    "-2147483593": "Elk Falls"
+   }
+  },
+  {
+   "id": -2147483616,
+   "rootMapId": -2147483352,
+   "name": "Elk Lakes",
+   "fullName": "Elk Lakes Provincial Park",
+   "url": "https://bcparks.ca/elk-lakes-park/",
+   "lat": 50.480663,
+   "lng": -115.089012,
+   "campsites": false,
+   "resourceCategoryIds": [
+    -2147483641
+   ],
+   "maps": {}
+  },
+  {
+   "id": -2147483615,
+   "rootMapId": -2147483591,
+   "name": "Ellison",
+   "fullName": "Ellison Provincial Park",
+   "url": "https://bcparks.ca/ellison-park/",
+   "lat": 50.175104,
+   "lng": -119.434145,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648
+   ],
+   "maps": {
+    "-2147483590": "Campground",
+    "-2147483591": "Ellison"
+   }
+  },
+  {
+   "id": -2147483614,
+   "rootMapId": -2147483589,
+   "name": "Englishman River Falls",
+   "fullName": "Englishman River Falls Provincial Park",
+   "url": "https://bcparks.ca/englishman-river-falls-park/",
+   "lat": 49.24728,
+   "lng": -124.351679,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648
+   ],
+   "maps": {
+    "-2147483589": "Englishman River Falls"
+   }
+  },
+  {
+   "id": -2147483613,
+   "rootMapId": -2147483588,
+   "name": "Fillongley",
+   "fullName": "Fillongley Provincial Park",
+   "url": "https://bcparks.ca/fillongley-park/",
+   "lat": 49.543568,
+   "lng": -124.762027,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648
+   ],
+   "maps": {
+    "-2147483587": "Campground",
+    "-2147483588": "Fillongley"
+   }
+  },
+  {
+   "id": -2147483612,
+   "rootMapId": -2147483586,
+   "name": "Fintry",
+   "fullName": "Fintry Provincial Park",
+   "url": "https://bcparks.ca/fintry-park/",
+   "lat": 50.136577,
+   "lng": -119.506861,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648,
+    -2147483644
+   ],
+   "maps": {
+    "-2147483585": "A (Sites 1-50)",
+    "-2147483582": "Group Sites",
+    "-2147483584": "B (Sites 51-82)",
+    "-2147483583": "C (Sites 83-110)",
+    "-2147483257": "E (Sites 161-190)",
+    "-2147483328": "D (Sites 111-160)",
+    "-2147483586": "Fintry"
+   }
+  },
+  {
+   "id": -2147483610,
+   "rootMapId": -2147483581,
+   "name": "French Beach",
+   "fullName": "French Beach Provincial Park",
+   "url": "https://bcparks.ca/french-beach-park/",
+   "lat": 48.392727,
+   "lng": -123.942634,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648,
+    -2147483644
+   ],
+   "maps": {
+    "-2147483580": "Campground",
+    "-2147483579": "Group Site",
+    "-2147483581": "French Beach"
+   }
+  },
+  {
+   "id": -2147483609,
+   "rootMapId": -2147483578,
+   "name": "Garibaldi",
+   "fullName": "Garibaldi Provincial Park",
+   "url": "https://bcparks.ca/garibaldi-park/",
+   "lat": 49.963373,
+   "lng": -122.670368,
+   "campsites": false,
+   "resourceCategoryIds": [
+    -2147483642,
+    -2147483639,
+    -2147483637
+   ],
+   "maps": {}
+  },
+  {
+   "id": -2147483607,
+   "rootMapId": -2147483577,
+   "name": "Gladstone",
+   "fullName": "Gladstone Provincial Park",
+   "url": "https://bcparks.ca/gladstone-park/",
+   "lat": 49.228326,
+   "lng": -118.264669,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648
+   ],
+   "maps": {
+    "-2147483577": "Gladstone"
+   }
+  },
+  {
+   "id": -2147483606,
+   "rootMapId": -2147483576,
+   "name": "Golden Ears",
+   "fullName": "Golden Ears Provincial Park",
+   "url": "https://bcparks.ca/golden-ears-park/",
+   "lat": 49.499726,
+   "lng": -122.450121,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648,
+    -2147483644
+   ],
+   "maps": {
+    "-2147483574": "Alouette South",
+    "-2147483575": "Alouette North",
+    "-2147483573": "Gold Creek",
+    "-2147483571": "Group Sites",
+    "-2147483259": "Alouette",
+    "-2147483572": "North Beach",
+    "-2147483576": "Golden Ears"
+   }
+  },
+  {
+   "id": -2147483506,
+   "rootMapId": -2147483326,
+   "name": "Golden Ears Backcountry",
+   "fullName": "Golden Ears Backcountry",
+   "url": "https://bcparks.ca/golden-ears-park/",
+   "lat": 49.499726,
+   "lng": -122.450121,
+   "campsites": false,
+   "resourceCategoryIds": [
+    -2147483642,
+    -2147483641
+   ],
+   "maps": {}
+  },
+  {
+   "id": -2147483605,
+   "rootMapId": -2147483570,
+   "name": "Goldstream",
+   "fullName": "Goldstream Provincial Park",
+   "url": "https://bcparks.ca/goldstream-park/",
+   "lat": 48.471854,
+   "lng": -123.555082,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648,
+    -2147483644
+   ],
+   "maps": {
+    "-2147483567": "Group Sites",
+    "-2147483568": "Sites 19-145",
+    "-2147483569": "Sites 1A-18C",
+    "-2147483570": "Goldstream"
+   }
+  },
+  {
+   "id": -2147483604,
+   "rootMapId": -2147483566,
+   "name": "Gordon Bay",
+   "fullName": "Gordon Bay Provincial Park",
+   "url": "https://bcparks.ca/gordon-bay-park/",
+   "lat": 48.83432,
+   "lng": -124.198315,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648,
+    -2147483647,
+    -2147483644
+   ],
+   "maps": {
+    "-2147483564": "Group Site",
+    "-2147483565": "Campground",
+    "-2147483566": "Gordon Bay"
+   }
+  },
+  {
+   "id": -2147483603,
+   "rootMapId": -2147483562,
+   "name": "Green Lake",
+   "fullName": "Green Lake Provincial Park",
+   "url": "https://bcparks.ca/green-lake-park/",
+   "lat": 51.443748,
+   "lng": -121.143653,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648,
+    -2147483644,
+    -2147483640
+   ],
+   "maps": {
+    "-2147483561": "Arrowhead",
+    "-2147483560": "Emerald Bay",
+    "-2147483559": "Sunset View",
+    "-2147483562": "Green Lake"
+   }
+  },
+  {
+   "id": -2147483498,
+   "rootMapId": -2147483302,
+   "name": "Gwillim Lake",
+   "fullName": "Gwillim Lake Provincial Park",
+   "url": "https://bcparks.ca/gwillim-lake-park/",
+   "lat": 55.415211,
+   "lng": -121.290783,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648
+   ],
+   "maps": {
+    "-2147483302": "Gwillim Lake"
+   }
+  },
+  {
+   "id": -2147483602,
+   "rootMapId": -2147483350,
+   "name": "Halkett Bay Marine",
+   "fullName": "Halkett Bay Marine Park",
+   "url": "https://bcparks.ca/halkett-bay-marine-park/",
+   "lat": 49.4576139999999,
+   "lng": -123.33132,
+   "campsites": false,
+   "resourceCategoryIds": [
+    -2147483641
+   ],
+   "maps": {}
+  },
+  {
+   "id": -2147483601,
+   "rootMapId": -2147483557,
+   "name": "Herald",
+   "fullName": "Herald Provincial Park",
+   "url": "https://bcparks.ca/herald-park/",
+   "lat": 50.790602,
+   "lng": -119.203354,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648
+   ],
+   "maps": {
+    "-2147483556": "Campgrounds",
+    "-2147483557": "Herald"
+   }
+  },
+  {
+   "id": -2147483600,
+   "rootMapId": -2147483555,
+   "name": "Horsefly Lake",
+   "fullName": "Horsefly Lake Provincial Park",
+   "url": "https://bcparks.ca/horsefly-lake-park/",
+   "lat": 52.389028,
+   "lng": -121.287026,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648
+   ],
+   "maps": {
+    "-2147483555": "Horsefly Lake"
+   }
+  },
+  {
+   "id": -2147483599,
+   "rootMapId": -2147483554,
+   "name": "Inland Lake",
+   "fullName": "Inland Lake Provincial Park",
+   "url": "https://bcparks.ca/inland-lake-park/",
+   "lat": 49.951547,
+   "lng": -124.479418,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648,
+    -2147483641
+   ],
+   "maps": {
+    "-2147483553": "Campground",
+    "-2147483349": "Inland Lake Backcountry Registration",
+    "-2147483554": "Inland Lake"
+   }
+  },
+  {
+   "id": -2147483598,
+   "rootMapId": -2147483348,
+   "name": "Jedediah Island Marine",
+   "fullName": "Jedediah Island Marine Park",
+   "url": "https://bcparks.ca/jedediah-island-marine-park/",
+   "lat": 49.498602,
+   "lng": -124.208233,
+   "campsites": false,
+   "resourceCategoryIds": [
+    -2147483641
+   ],
+   "maps": {}
+  },
+  {
+   "id": -2147483503,
+   "rootMapId": -2147483311,
+   "name": "Jimsmith Lake",
+   "fullName": "Jimsmith Lake Provincial Park",
+   "url": "https://bcparks.ca/jimsmith-lake-park/",
+   "lat": 49.482731,
+   "lng": -115.840979,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648
+   ],
+   "maps": {
+    "-2147483311": "Jimsmith Lake"
+   }
+  },
+  {
+   "id": -2147483597,
+   "rootMapId": -2147483548,
+   "name": "Joffre Lakes",
+   "fullName": "Joffre Lakes Provincial Park",
+   "url": "https://bcparks.ca/joffre-lakes-park/",
+   "lat": 50.344139,
+   "lng": -122.477854,
+   "campsites": false,
+   "resourceCategoryIds": [
+    -2147483642
+   ],
+   "maps": {}
+  },
+  {
+   "id": -2147483596,
+   "rootMapId": -2147483547,
+   "name": "Juan de Fuca",
+   "fullName": "Juan de Fuca Provincial Park",
+   "url": "https://bcparks.ca/juan-de-fuca-park/",
+   "lat": 48.480576,
+   "lng": -124.253927,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648,
+    -2147483641
+   ],
+   "maps": {
+    "-2147483347": "Juan de Fuca Backcountry Registration",
+    "-2147483546": "China Beach Campground",
+    "-2147483547": "Juan de Fuca"
+   }
+  },
+  {
+   "id": -2147483595,
+   "rootMapId": -2147483545,
+   "name": "Juniper Beach",
+   "fullName": "Juniper Beach Provincial Park",
+   "url": "https://bcparks.ca/juniper-beach-park/",
+   "lat": 50.786261,
+   "lng": -121.08252,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648
+   ],
+   "maps": {
+    "-2147483543": "Sites 17-21",
+    "-2147483544": "Sites 1-16, 22-32",
+    "-2147483545": "Juniper Beach"
+   }
+  },
+  {
+   "id": -2147483594,
+   "rootMapId": -2147483542,
+   "name": "Kekuli Bay",
+   "fullName": "Kekuli Bay Provincial Park",
+   "url": "https://bcparks.ca/kekuli-bay-park/",
+   "lat": 50.184034,
+   "lng": -119.338695,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648
+   ],
+   "maps": {
+    "-2147483542": "Kekuli Bay"
+   }
+  },
+  {
+   "id": -2147483593,
+   "rootMapId": -2147483541,
+   "name": "Kentucky Alleyne",
+   "fullName": "Kentucky-Alleyne Provincial Park",
+   "url": "https://bcparks.ca/kentucky-alleyne-park/",
+   "lat": 49.908527,
+   "lng": -120.566905,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648,
+    -2147483644
+   ],
+   "maps": {
+    "-2147483540": "Kentucky Lake",
+    "-2147483539": "Alleyne Lake & West Pond",
+    "-2147483316": "Forest Loop & Group Sites",
+    "-2147483541": "Kentucky-Alleyne"
+   }
+  },
+  {
+   "id": -2147483592,
+   "rootMapId": -2147483538,
+   "name": "Kettle River",
+   "fullName": "Kettle River Recreation Area",
+   "url": "https://bcparks.ca/kettle-river-recreation-area/",
+   "lat": 49.109469,
+   "lng": -118.98043,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648,
+    -2147483644
+   ],
+   "maps": {
+    "-2147483535": "Group Sites",
+    "-2147483537": "Sites 1-87",
+    "-2147483536": "Sites 88-114",
+    "-2147483538": "Kettle River"
+   }
+  },
+  {
+   "id": -2147483591,
+   "rootMapId": -2147483534,
+   "name": "Kikomun Creek",
+   "fullName": "Kikomun Creek Provincial Park",
+   "url": "https://bcparks.ca/kikomun-creek-park/",
+   "lat": 49.238326,
+   "lng": -115.25672,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648,
+    -2147483645,
+    -2147483644
+   ],
+   "maps": {
+    "-2147483530": "Group Sites",
+    "-2147483533": "Kalispell",
+    "-2147483532": "Surveyors",
+    "-2147483531": "Ponderosa",
+    "-2147483534": "Kikomun Creek"
+   }
+  },
+  {
+   "id": -2147483590,
+   "rootMapId": -2147483529,
+   "name": "Kleanza Creek",
+   "fullName": "Kleanza Creek Provincial Park",
+   "url": "https://bcparks.ca/kleanza-creek-park/",
+   "lat": 54.59767,
+   "lng": -128.396176,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648
+   ],
+   "maps": {
+    "-2147483529": "Kleanza Creek"
+   }
+  },
+  {
+   "id": -2147483589,
+   "rootMapId": -2147483528,
+   "name": "Kokanee Creek",
+   "fullName": "Kokanee Creek Provincial Park",
+   "url": "https://bcparks.ca/kokanee-creek-park/",
+   "lat": 49.607815,
+   "lng": -117.122883,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648,
+    -2147483647,
+    -2147483644
+   ],
+   "maps": {
+    "-2147483526": "Sandspit Campground",
+    "-2147483527": "Redfish Campground",
+    "-2147483525": "Friends Campground",
+    "-2147483524": "Osprey Point Campground",
+    "-2147483528": "Kokanee Creek"
+   }
+  },
+  {
+   "id": -2147483588,
+   "rootMapId": -2147483346,
+   "name": "Kokanee Glacier",
+   "fullName": "Kokanee Glacier Provincial Park",
+   "url": "https://bcparks.ca/kokanee-glacier-park/",
+   "lat": 49.781727,
+   "lng": -117.136163,
+   "campsites": false,
+   "resourceCategoryIds": [
+    -2147483641
+   ],
+   "maps": {}
+  },
+  {
+   "id": -2147483587,
+   "rootMapId": -2147483279,
+   "name": "Kootenay Lake",
+   "fullName": "Kootenay Lake Provincial Park",
+   "url": "https://bcparks.ca/kootenay-lake-park/",
+   "lat": 50.142075,
+   "lng": -116.954925,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648,
+    -2147483644
+   ],
+   "maps": {
+    "-2147483519": "Group Site",
+    "-2147483520": "Davis Creek Campground Sites 11-32",
+    "-2147483521": "Cove Loop Sites 1-10",
+    "-2147483279": "Kootenay Lake",
+    "-2147483280": "Lost Ledge Campground",
+    "-2147483282": "Davis Creek Campground"
+   }
+  },
+  {
+   "id": -2147483586,
+   "rootMapId": -2147483518,
+   "name": "Lac La Hache",
+   "fullName": "Lac La Hache Provincial Park",
+   "url": "https://bcparks.ca/lac-la-hache-park/",
+   "lat": 51.85822,
+   "lng": -121.63719,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648,
+    -2147483640
+   ],
+   "maps": {
+    "-2147483518": "Lac La Hache",
+    "-2147483517": "Campground & Group Picnic Area"
+   }
+  },
+  {
+   "id": -2147483585,
+   "rootMapId": -2147483516,
+   "name": "Lac Le Jeune",
+   "fullName": "Lac Le Jeune Provincial Park",
+   "url": "https://bcparks.ca/lac-le-jeune-park/",
+   "lat": 50.48022,
+   "lng": -120.471332,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648
+   ],
+   "maps": {
+    "-2147483516": "Lac Le Jeune"
+   }
+  },
+  {
+   "id": -2147483584,
+   "rootMapId": -2147483515,
+   "name": "Lakelse Lake",
+   "fullName": "Lakelse Lake Provincial Park",
+   "url": "https://bcparks.ca/lakelse-lake-park/",
+   "lat": 54.409655,
+   "lng": -128.53381,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648,
+    -2147483644
+   ],
+   "maps": {
+    "-2147483513": "Sites 86-164",
+    "-2147483514": "Sites 1-85",
+    "-2147483512": "Group Site",
+    "-2147483515": "Lakelse Lake"
+   }
+  },
+  {
+   "id": -2147483583,
+   "rootMapId": -2147483511,
+   "name": "Liard River Hot Springs",
+   "fullName": "Liard River Hot Springs Provincial Park",
+   "url": "https://bcparks.ca/liard-river-hot-springs-park/",
+   "lat": 59.419877,
+   "lng": -126.089826,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648,
+    -2147483647
+   ],
+   "maps": {
+    "-2147483511": "Liard River Hot Springs"
+   }
+  },
+  {
+   "id": -2147483582,
+   "rootMapId": -2147483510,
+   "name": "Little Qualicum Falls",
+   "fullName": "Little Qualicum Falls Provincial Park",
+   "url": "https://bcparks.ca/little-qualicum-falls-park/",
+   "lat": 49.2933989999999,
+   "lng": -124.598672,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648
+   ],
+   "maps": {
+    "-2147483509": "Upper Campground",
+    "-2147483508": "Lower Campground",
+    "-2147483256": "Walk-In Sites",
+    "-2147483510": "Little Qualicum Falls"
+   }
+  },
+  {
+   "id": -2147483502,
+   "rootMapId": -2147483309,
+   "name": "Lockhart Beach",
+   "fullName": "Lockhart Beach Provincial Park",
+   "url": "https://bcparks.ca/lockhart-beach-park/",
+   "lat": 49.5087159999999,
+   "lng": -116.786963,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648
+   ],
+   "maps": {
+    "-2147483309": "Lockhart Beach"
+   }
+  },
+  {
+   "id": -2147483581,
+   "rootMapId": -2147483507,
+   "name": "Loveland Bay",
+   "fullName": "Loveland Bay Provincial Park",
+   "url": "https://bcparks.ca/loveland-bay-park/",
+   "lat": 50.050176,
+   "lng": -125.44684,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648,
+    -2147483644
+   ],
+   "maps": {
+    "-2147483507": "Loveland Bay"
+   }
+  },
+  {
+   "id": -2147483580,
+   "rootMapId": -2147483506,
+   "name": "Mabel Lake",
+   "fullName": "Mabel Lake Provincial Park",
+   "url": "https://bcparks.ca/mabel-lake-park/",
+   "lat": 50.458964,
+   "lng": -118.72581,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648,
+    -2147483644
+   ],
+   "maps": {
+    "-2147483505": "Monashee Loop",
+    "-2147483504": "Trinity Loop",
+    "-2147483503": "Group Site",
+    "-2147483329": "Taylor Creek Loop",
+    "-2147483506": "Mabel Lake"
+   }
+  },
+  {
+   "id": -2147483579,
+   "rootMapId": -2147483345,
+   "name": "Main Lake",
+   "fullName": "Main Lake Provincial Park",
+   "url": "https://bcparks.ca/main-lake-park/",
+   "lat": 50.206453,
+   "lng": -125.209822,
+   "campsites": false,
+   "resourceCategoryIds": [
+    -2147483641
+   ],
+   "maps": {}
+  },
+  {
+   "id": -2147483578,
+   "rootMapId": -2147483502,
+   "name": "Martha Creek",
+   "fullName": "Martha Creek Provincial Park",
+   "url": "https://bcparks.ca/martha-creek-park/",
+   "lat": 51.148548,
+   "lng": -118.201962,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648,
+    -2147483640
+   ],
+   "maps": {
+    "-2147483500": "Sites 48-89",
+    "-2147483501": "Sites 1-47, 90-109",
+    "-2147483502": "Martha Creek"
+   }
+  },
+  {
+   "id": -2147483577,
+   "rootMapId": -2147483499,
+   "name": "McDonald Creek",
+   "fullName": "McDonald Creek Provincial Park",
+   "url": "https://bcparks.ca/mcdonald-creek-park/",
+   "lat": 50.144212,
+   "lng": -117.807467,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648
+   ],
+   "maps": {
+    "-2147483498": "Sites 1-18",
+    "-2147483496": "Sites 40-92",
+    "-2147483497": "Sites 19-39, 93-111",
+    "-2147483499": "McDonald Creek"
+   }
+  },
+  {
+   "id": -2147483576,
+   "rootMapId": -2147483495,
+   "name": "Meziadin Lake",
+   "fullName": "Meziadin Lake Provincial Park",
+   "url": "https://bcparks.ca/meziadin-lake-park/",
+   "lat": 56.087899,
+   "lng": -129.305845,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648
+   ],
+   "maps": {
+    "-2147483495": "Meziadin Lake",
+    "-2147483493": "Sites 25-66",
+    "-2147483494": "Sites 2-24"
+   }
+  },
+  {
+   "id": -2147483575,
+   "rootMapId": -2147483492,
+   "name": "Miracle Beach",
+   "fullName": "Miracle Beach Provincial Park",
+   "url": "https://bcparks.ca/miracle-beach-park/",
+   "lat": 49.847955,
+   "lng": -125.098065,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648,
+    -2147483647,
+    -2147483644,
+    -2147483640
+   ],
+   "maps": {
+    "-2147483490": "Sites 126-201, G1",
+    "-2147483489": "Picnic Shelter",
+    "-2147483491": "Sites 1-125",
+    "-2147483492": "Miracle Beach"
+   }
+  },
+  {
+   "id": -2147483574,
+   "rootMapId": -2147483487,
+   "name": "Moberly Lake",
+   "fullName": "Moberly Lake Provincial Park",
+   "url": "https://bcparks.ca/moberly-lake-park/",
+   "lat": 55.807388,
+   "lng": -121.693989,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648,
+    -2147483640
+   ],
+   "maps": {
+    "-2147483487": "Moberly Lake"
+   }
+  },
+  {
+   "id": -2147483573,
+   "rootMapId": -2147483344,
+   "name": "Monashee",
+   "fullName": "Monashee Provincial Park",
+   "url": "https://bcparks.ca/monashee-park/",
+   "lat": 50.5427,
+   "lng": -118.264741,
+   "campsites": false,
+   "resourceCategoryIds": [
+    -2147483641
+   ],
+   "maps": {}
+  },
+  {
+   "id": -2147483572,
+   "rootMapId": -2147483486,
+   "name": "Monck",
+   "fullName": "Monck Provincial Park",
+   "url": "https://bcparks.ca/monck-park/",
+   "lat": 50.175223,
+   "lng": -120.539348,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648,
+    -2147483647
+   ],
+   "maps": {
+    "-2147483483": "C (Sites 59-110)",
+    "-2147483485": "A (Sites 1-30)",
+    "-2147483484": "B (Sites 31-58, 111-132)",
+    "-2147483486": "Monck"
+   }
+  },
+  {
+   "id": -2147483571,
+   "rootMapId": -2147483482,
+   "name": "Montague Harbour Marine",
+   "fullName": "Montague Harbour Marine Park",
+   "url": "https://bcparks.ca/montague-harbour-marine-park/",
+   "lat": 48.900101,
+   "lng": -123.404335,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648,
+    -2147483647,
+    -2147483644
+   ],
+   "maps": {
+    "-2147483482": "Montague Harbour Marine"
+   }
+  },
+  {
+   "id": -2147483570,
+   "rootMapId": -2147483481,
+   "name": "Morton Lake",
+   "fullName": "Morton Lake Provincial Park",
+   "url": "https://bcparks.ca/morton-lake-park/",
+   "lat": 50.124386,
+   "lng": -125.478719,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648
+   ],
+   "maps": {
+    "-2147483481": "Morton Lake"
+   }
+  },
+  {
+   "id": -2147483569,
+   "rootMapId": -2147483480,
+   "name": "Mount Assiniboine",
+   "fullName": "Mount Assiniboine Provincial Park",
+   "url": "https://bcparks.ca/mount-assiniboine-park/",
+   "lat": 50.93723,
+   "lng": -115.760726,
+   "campsites": false,
+   "resourceCategoryIds": [
+    -2147483642,
+    -2147483641
+   ],
+   "maps": {}
+  },
+  {
+   "id": -2147483568,
+   "rootMapId": -2147483479,
+   "name": "Mount Fernie",
+   "fullName": "Mount Fernie Provincial Park",
+   "url": "https://bcparks.ca/mount-fernie-park/",
+   "lat": 49.488605,
+   "lng": -115.101665,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648
+   ],
+   "maps": {
+    "-2147483479": "Mount Fernie"
+   }
+  },
+  {
+   "id": -2147483567,
+   "rootMapId": -2147483478,
+   "name": "Mount Robson",
+   "fullName": "Mount Robson Provincial Park",
+   "url": "https://bcparks.ca/mount-robson-park/",
+   "lat": 53.050806,
+   "lng": -119.361587,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648,
+    -2147483644
+   ],
+   "maps": {
+    "-2147483477": "Robson Meadows Campground",
+    "-2147483475": "Lucerne Campground",
+    "-2147483476": "Robson River Campground",
+    "-2147483478": "Mount Robson"
+   }
+  },
+  {
+   "id": -2147483566,
+   "rootMapId": -2147483474,
+   "name": "Mount Seymour",
+   "fullName": "Mount Seymour Provincial Park",
+   "url": "https://bcparks.ca/mount-seymour-park/",
+   "lat": 49.38852,
+   "lng": -122.91933,
+   "campsites": false,
+   "resourceCategoryIds": [
+    -2147483644
+   ],
+   "maps": {}
+  },
+  {
+   "id": -2147483565,
+   "rootMapId": -2147483473,
+   "name": "Moyie Lake",
+   "fullName": "Moyie Lake Provincial Park",
+   "url": "https://bcparks.ca/moyie-lake-park/",
+   "lat": 49.372626,
+   "lng": -115.831636,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648
+   ],
+   "maps": {
+    "-2147483473": "Moyie Lake",
+    "-2147483472": "Campground"
+   }
+  },
+  {
+   "id": -2147483499,
+   "rootMapId": -2147483305,
+   "name": "Muncho Lake",
+   "fullName": "Muncho Lake Provincial Park",
+   "url": "https://bcparks.ca/muncho-lake-park/",
+   "lat": 58.937816,
+   "lng": -125.720948,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648
+   ],
+   "maps": {
+    "-2147483304": "MacDonald Campground",
+    "-2147483303": "Strawberry Flats Campground",
+    "-2147483305": "Muncho Lake"
+   }
+  },
+  {
+   "id": -2147483564,
+   "rootMapId": -2147483471,
+   "name": "Nairn Falls",
+   "fullName": "Nairn Falls Provincial Park",
+   "url": "https://bcparks.ca/nairn-falls-park/",
+   "lat": 50.290407,
+   "lng": -122.829483,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648
+   ],
+   "maps": {
+    "-2147483471": "Nairn Falls"
+   }
+  },
+  {
+   "id": -2147483504,
+   "rootMapId": -2147483313,
+   "name": "Norbury Lake",
+   "fullName": "Norbury Lake Provincial Park",
+   "url": "https://bcparks.ca/norbury-lake-park/",
+   "lat": 49.540883,
+   "lng": -115.484652,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648
+   ],
+   "maps": {
+    "-2147483312": "Campground",
+    "-2147483313": "Norbury Lake"
+   }
+  },
+  {
+   "id": -2147483562,
+   "rootMapId": -2147483468,
+   "name": "North Thompson River",
+   "fullName": "North Thompson River Provincial Park",
+   "url": "https://bcparks.ca/north-thompson-river-park/",
+   "lat": 51.62861,
+   "lng": -120.081053,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648
+   ],
+   "maps": {
+    "-2147483468": "North Thompson River"
+   }
+  },
+  {
+   "id": -2147483561,
+   "rootMapId": -2147483464,
+   "name": "Okanagan Lake North",
+   "fullName": "Okanagan Lake North Provincial Park",
+   "url": "https://bcparks.ca/okanagan-lake-park/",
+   "lat": 49.685788,
+   "lng": -119.725478,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648,
+    -2147483647
+   ],
+   "maps": {
+    "-2147483464": "Okanagan Lake North"
+   }
+  },
+  {
+   "id": -2147483560,
+   "rootMapId": -2147483463,
+   "name": "Okanagan Lake South",
+   "fullName": "Okanagan Lake South Provincial Park",
+   "url": "https://bcparks.ca/okanagan-lake-park/",
+   "lat": 49.685788,
+   "lng": -119.725478,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648,
+    -2147483647
+   ],
+   "maps": {
+    "-2147483461": "Walk-In Sites S89-S96",
+    "-2147483462": "Sites S1-S88",
+    "-2147483463": "Okanagan Lake South"
+   }
+  },
+  {
+   "id": -2147483559,
+   "rootMapId": -2147483459,
+   "name": "Otter Lake",
+   "fullName": "Otter Lake Provincial Park",
+   "url": "https://bcparks.ca/otter-lake-park/",
+   "lat": 49.585847,
+   "lng": -120.77415,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648
+   ],
+   "maps": {
+    "-2147483459": "Otter Lake"
+   }
+  },
+  {
+   "id": -2147483558,
+   "rootMapId": -2147483458,
+   "name": "Paarens Beach",
+   "fullName": "Paarens Beach Provincial Park",
+   "url": "https://bcparks.ca/paarens-beach-park/",
+   "lat": 54.418483,
+   "lng": -124.380053,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648
+   ],
+   "maps": {
+    "-2147483458": "Paarens Beach"
+   }
+  },
+  {
+   "id": -2147483557,
+   "rootMapId": -2147483457,
+   "name": "Paul Lake",
+   "fullName": "Paul Lake Provincial Park",
+   "url": "https://bcparks.ca/paul-lake-park/",
+   "lat": 50.7422869999999,
+   "lng": -120.12762,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648,
+    -2147483644
+   ],
+   "maps": {
+    "-2147483455": "Group Camping",
+    "-2147483456": "Sites 1-90",
+    "-2147483457": "Paul Lake"
+   }
+  },
+  {
+   "id": -2147483556,
+   "rootMapId": -2147483454,
+   "name": "Peace Arch",
+   "fullName": "Peace Arch Provincial Park",
+   "url": "https://bcparks.ca/peace-arch-park/",
+   "lat": 49.004088,
+   "lng": -122.757699,
+   "campsites": false,
+   "resourceCategoryIds": [
+    -2147483640
+   ],
+   "maps": {}
+  },
+  {
+   "id": -2147483555,
+   "rootMapId": -2147483343,
+   "name": "Pilot Bay",
+   "fullName": "Pilot Bay Provincial Park",
+   "url": "https://bcparks.ca/pilot-bay-park/",
+   "lat": 49.637144,
+   "lng": -116.86945,
+   "campsites": false,
+   "resourceCategoryIds": [
+    -2147483641
+   ],
+   "maps": {}
+  },
+  {
+   "id": -2147483553,
+   "rootMapId": -2147483342,
+   "name": "Pirates Cove Marine",
+   "fullName": "Pirates Cove Marine Park",
+   "url": "https://bcparks.ca/pirates-cove-marine-park/",
+   "lat": 49.095895,
+   "lng": -123.725941,
+   "campsites": false,
+   "resourceCategoryIds": [
+    -2147483641
+   ],
+   "maps": {}
+  },
+  {
+   "id": -2147483551,
+   "rootMapId": -2147483452,
+   "name": "Porpoise Bay",
+   "fullName": "Porpoise Bay Provincial Park",
+   "url": "https://bcparks.ca/porpoise-bay-park/",
+   "lat": 49.506583,
+   "lng": -123.7485,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648,
+    -2147483647,
+    -2147483644,
+    -2147483640
+   ],
+   "maps": {
+    "-2147483450": "Group and Picnic",
+    "-2147483451": "Campground",
+    "-2147483452": "Porpoise Bay"
+   }
+  },
+  {
+   "id": -2147483550,
+   "rootMapId": -2147483449,
+   "name": "Porteau Cove",
+   "fullName": "Porteau Cove Provincial Park",
+   "url": "https://bcparks.ca/porteau-cove-park/",
+   "lat": 49.556322,
+   "lng": -123.238203,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648,
+    -2147483647
+   ],
+   "maps": {
+    "-2147483447": "B (Sites 38-44)",
+    "-2147483448": "A (Sites 1-37)",
+    "-2147483446": "WalkIn (W1-W16)",
+    "-2147483449": "Porteau Cove"
+   }
+  },
+  {
+   "id": -2147483549,
+   "rootMapId": -2147483444,
+   "name": "Premier Lake",
+   "fullName": "Premier Lake Provincial Park",
+   "url": "https://bcparks.ca/premier-lake-park/",
+   "lat": 49.910611,
+   "lng": -115.644254,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648
+   ],
+   "maps": {
+    "-2147483443": "A (Sites 1-41)",
+    "-2147483442": "B (Sites 42-57)",
+    "-2147483444": "Premier Lake"
+   }
+  },
+  {
+   "id": -2147483548,
+   "rootMapId": -2147483441,
+   "name": "Prudhomme Lake",
+   "fullName": "Prudhomme Lake Provincial Park",
+   "url": "https://bcparks.ca/prudhomme-lake-park/",
+   "lat": 54.240706,
+   "lng": -130.131805,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648
+   ],
+   "maps": {
+    "-2147483440": "Sites 1-24",
+    "-2147483441": "Prudhomme Lake"
+   }
+  },
+  {
+   "id": -2147483547,
+   "rootMapId": -2147483439,
+   "name": "Purden Lake",
+   "fullName": "Purden Lake Provincial Park",
+   "url": "https://bcparks.ca/purden-lake-park/",
+   "lat": 53.9279569999999,
+   "lng": -121.908309,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648
+   ],
+   "maps": {
+    "-2147483438": "Campground",
+    "-2147483439": "Purden Lake"
+   }
+  },
+  {
+   "id": -2147483546,
+   "rootMapId": -2147483341,
+   "name": "Raft Cove",
+   "fullName": "Raft Cove Provincial Park",
+   "url": "https://bcparks.ca/raft-cove-park/",
+   "lat": 50.5843819999999,
+   "lng": -128.236155,
+   "campsites": false,
+   "resourceCategoryIds": [
+    -2147483641
+   ],
+   "maps": {}
+  },
+  {
+   "id": -2147483545,
+   "rootMapId": -2147483437,
+   "name": "Rathtrevor Beach",
+   "fullName": "Rathtrevor Beach Provincial Park",
+   "url": "https://bcparks.ca/rathtrevor-beach-park/",
+   "lat": 49.322571,
+   "lng": -124.26199,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648,
+    -2147483644,
+    -2147483640
+   ],
+   "maps": {
+    "-2147483433": "Group Sites & Picnic Shelters",
+    "-2147483435": "Walk-in",
+    "-2147483434": "Sites 175 - 226",
+    "-2147483436": "Campground",
+    "-2147483437": "Rathtrevor Beach"
+   }
+  },
+  {
+   "id": -2147483544,
+   "rootMapId": -2147483431,
+   "name": "Red Bluff",
+   "fullName": "Red Bluff Provincial Park",
+   "url": "https://bcparks.ca/red-bluff-park/",
+   "lat": 54.851721,
+   "lng": -126.181107,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648
+   ],
+   "maps": {
+    "-2147483431": "Red Bluff"
+   }
+  },
+  {
+   "id": -2147483543,
+   "rootMapId": -2147483430,
+   "name": "Rolley Lake",
+   "fullName": "Rolley Lake Provincial Park",
+   "url": "https://bcparks.ca/rolley-lake-park/",
+   "lat": 49.243523,
+   "lng": -122.386869,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648
+   ],
+   "maps": {
+    "-2147483430": "Rolley Lake",
+    "-2147483251": "Walk-in",
+    "-2147483429": "Campground"
+   }
+  },
+  {
+   "id": -2147483542,
+   "rootMapId": -2147483428,
+   "name": "Rosebery",
+   "fullName": "Rosebery Provincial Park",
+   "url": "https://bcparks.ca/rosebery-park/",
+   "lat": 50.035202,
+   "lng": -117.403635,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648
+   ],
+   "maps": {
+    "-2147483428": "Rosebery",
+    "-2147483427": "Sites 1-35"
+   }
+  },
+  {
+   "id": -2147483541,
+   "rootMapId": -2147483426,
+   "name": "Ruckle",
+   "fullName": "Ruckle Provincial Park",
+   "url": "https://bcparks.ca/ruckle-park/",
+   "lat": 48.784649,
+   "lng": -123.385216,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648,
+    -2147483647,
+    -2147483644
+   ],
+   "maps": {
+    "-2147483425": "Sites RV1-RV8",
+    "-2147483423": "Sites 15-20",
+    "-2147483424": "Sites 1-14, G1-G3",
+    "-2147483426": "Ruckle"
+   }
+  },
+  {
+   "id": -2147483540,
+   "rootMapId": -2147483422,
+   "name": "Saltery Bay",
+   "fullName": "Saltery Bay Provincial Park",
+   "url": "https://bcparks.ca/saltery-bay-park/",
+   "lat": 49.782596,
+   "lng": -124.197307,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648
+   ],
+   "maps": {
+    "-2147483421": "Campground",
+    "-2147483422": "Saltery Bay"
+   }
+  },
+  {
+   "id": -2147483539,
+   "rootMapId": -2147483420,
+   "name": "Sasquatch",
+   "fullName": "Sasquatch Provincial Park",
+   "url": "https://bcparks.ca/sasquatch-park/",
+   "lat": 49.349805,
+   "lng": -121.723289,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648,
+    -2147483644
+   ],
+   "maps": {
+    "-2147483417": "Lakeside Campground",
+    "-2147483416": "Group Site",
+    "-2147483420": "Sasquatch",
+    "-2147483418": "Bench Campground",
+    "-2147483419": "Hicks Campground"
+   }
+  },
+  {
+   "id": -2147483563,
+   "rootMapId": -2147483470,
+   "name": "Saysutshun (Newcastle Island Marine)",
+   "fullName": "Saysutshun (Newcastle Island Marine) Park",
+   "url": "https://bcparks.ca/saysutshun-newcastle-island-marine-park/",
+   "lat": 49.190205,
+   "lng": -123.934833,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648,
+    -2147483647,
+    -2147483644
+   ],
+   "maps": {
+    "-2147483469": "Campground",
+    "-2147483470": "Saysutshun (Newcastle Island Marine)"
+   }
+  },
+  {
+   "id": -2147483536,
+   "rootMapId": -2147483414,
+   "name": "Shuswap Lake",
+   "fullName": "Shuswap Lake Provincial Park",
+   "url": "https://bcparks.ca/shuswap-lake-park/",
+   "lat": 50.91051,
+   "lng": -119.415138,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648,
+    -2147483647,
+    -2147483644
+   ],
+   "maps": {
+    "-2147483412": "Sites 136-330, G1",
+    "-2147483413": "Sites 1-135",
+    "-2147483414": "Shuswap Lake"
+   }
+  },
+  {
+   "id": -2147483535,
+   "rootMapId": -2147483410,
+   "name": "Silver Lake",
+   "fullName": "Silver Lake Provincial Park",
+   "url": "https://bcparks.ca/silver-lake-park/",
+   "lat": 49.315208,
+   "lng": -121.412179,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648
+   ],
+   "maps": {
+    "-2147483410": "Silver Lake"
+   }
+  },
+  {
+   "id": -2147483534,
+   "rootMapId": -2147483368,
+   "name": "Skagit Valley",
+   "fullName": "Skagit Valley Provincial Park",
+   "url": "https://bcparks.ca/skagit-valley-park/",
+   "lat": 49.121433,
+   "lng": -121.159887,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648,
+    -2147483644
+   ],
+   "maps": {
+    "-2147483407": "Ross Lake A",
+    "-2147483406": "Ross Lake B",
+    "-2147483405": "Ross Lake C",
+    "-2147483368": "Skagit Valley",
+    "-2147483408": "Ross Lake Campground"
+   }
+  },
+  {
+   "id": -2147483487,
+   "rootMapId": -2147483236,
+   "name": "Skihist",
+   "fullName": "Skihist Provincial Park",
+   "url": "https://bcparks.ca/skihist-park/",
+   "lat": 50.252893,
+   "lng": -121.508324,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648
+   ],
+   "maps": {
+    "-2147483236": "Skihist"
+   }
+  },
+  {
+   "id": -2147483533,
+   "rootMapId": -2147483404,
+   "name": "Smelt Bay",
+   "fullName": "Smelt Bay Provincial Park",
+   "url": "https://bcparks.ca/smelt-bay-park/",
+   "lat": 50.031574,
+   "lng": -124.993325,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648
+   ],
+   "maps": {
+    "-2147483404": "Smelt Bay"
+   }
+  },
+  {
+   "id": -2147483532,
+   "rootMapId": -2147483403,
+   "name": "Sowchea Bay",
+   "fullName": "Sowchea Bay Provincial Park",
+   "url": "https://bcparks.ca/sowchea-bay-park/",
+   "lat": 54.420121,
+   "lng": -124.449511,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648
+   ],
+   "maps": {
+    "-2147483403": "Sowchea Bay"
+   }
+  },
+  {
+   "id": -2147483531,
+   "rootMapId": -2147483402,
+   "name": "Sproat Lake",
+   "fullName": "Sproat Lake Provincial Park",
+   "url": "https://bcparks.ca/sproat-lake-park/",
+   "lat": 49.2971899999999,
+   "lng": -124.928166,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648
+   ],
+   "maps": {
+    "-2147483402": "Sproat Lake"
+   }
+  },
+  {
+   "id": -2147483530,
+   "rootMapId": -2147483401,
+   "name": "Stamp River",
+   "fullName": "Stamp River Provincial Park",
+   "url": "https://bcparks.ca/stamp-river-park/",
+   "lat": 49.342913,
+   "lng": -124.930844,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648
+   ],
+   "maps": {
+    "-2147483401": "Stamp River"
+   }
+  },
+  {
+   "id": -2147483486,
+   "rootMapId": -2147483234,
+   "name": "Steelhead",
+   "fullName": "Steelhead Provincial Park",
+   "url": "https://bcparks.ca/steelhead-park/",
+   "lat": 50.753424,
+   "lng": -120.868301,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648
+   ],
+   "maps": {
+    "-2147483235": "Sites 1-50",
+    "-2147483234": "Steelhead"
+   }
+  },
+  {
+   "id": -2147483528,
+   "rootMapId": -2147483400,
+   "name": "Stemwinder",
+   "fullName": "Stemwinder Provincial Park",
+   "url": "https://bcparks.ca/stemwinder-park/",
+   "lat": 49.370787,
+   "lng": -120.136279,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648
+   ],
+   "maps": {
+    "-2147483400": "Stemwinder"
+   }
+  },
+  {
+   "id": -2147483527,
+   "rootMapId": -2147483399,
+   "name": "Strathcona",
+   "fullName": "Strathcona Provincial Park",
+   "url": "https://bcparks.ca/strathcona-park/",
+   "lat": 49.640943,
+   "lng": -125.723,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648,
+    -2147483644
+   ],
+   "maps": {
+    "-2147483396": "Croteau Lake",
+    "-2147483397": "Ralph River Campground",
+    "-2147483399": "Strathcona",
+    "-2147483398": "Buttle Lake Campground"
+   }
+  },
+  {
+   "id": -2147483526,
+   "rootMapId": -2147483255,
+   "name": "Strathcona Backcountry",
+   "fullName": "Strathcona Backcountry",
+   "url": "https://bcparks.ca/strathcona-park/",
+   "lat": 49.640943,
+   "lng": -125.723,
+   "campsites": false,
+   "resourceCategoryIds": [
+    -2147483641
+   ],
+   "maps": {}
+  },
+  {
+   "id": -2147483525,
+   "rootMapId": -2147483395,
+   "name": "Summit Lake - Nakusp",
+   "fullName": "Summit Lake Provincial Park",
+   "url": "https://bcparks.ca/summit-lake-park/",
+   "lat": 50.155866,
+   "lng": -117.65404,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648,
+    -2147483640
+   ],
+   "maps": {
+    "-2147483394": "Sites 1-35 and Group Picnic Area",
+    "-2147483395": "Summit Lake - Nakusp"
+   }
+  },
+  {
+   "id": -2147483524,
+   "rootMapId": -2147483393,
+   "name": "Swan Lake",
+   "fullName": "Swan Lake Provincial Park",
+   "url": "https://bcparks.ca/swan-lake-park/",
+   "lat": 55.528126,
+   "lng": -120.028318,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648,
+    -2147483640
+   ],
+   "maps": {
+    "-2147483392": "Sites 1-44, PS-1",
+    "-2147483393": "Swan Lake"
+   }
+  },
+  {
+   "id": -2147483523,
+   "rootMapId": -2147483558,
+   "name": "sẁiẁs (Haynes Point)",
+   "fullName": "sẁiẁs Provincial Park (Haynes Point)",
+   "url": "https://bcparks.ca/swiws-park/",
+   "lat": 49.016527,
+   "lng": -119.450372,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648
+   ],
+   "maps": {
+    "-2147483558": "sẁiẁs (Haynes Point)"
+   }
+  },
+  {
+   "id": -2147483627,
+   "rootMapId": -2147483619,
+   "name": "Sx̱ótsaqel / Chilliwack Lake",
+   "fullName": "Sx̱ótsaqel / Chilliwack Lake Park",
+   "url": "https://bcparks.ca/sxotsaqel-chilliwack-lake-park/",
+   "lat": 49.070542,
+   "lng": -121.435171,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648,
+    -2147483641
+   ],
+   "maps": {
+    "-2147483357": "Sx̱ótsaqel / Chilliwack Lake Backcountry Registration",
+    "-2147483617": "Lindeman Loop",
+    "-2147483618": "Greendrop Loop",
+    "-2147483615": "Radium Loop",
+    "-2147483616": "Paleface Loop",
+    "-2147483614": "Flora Loop",
+    "-2147483619": "Sx̱ótsaqel / Chilliwack Lake"
+   }
+  },
+  {
+   "id": -2147483522,
+   "rootMapId": -2147483466,
+   "name": "sx̌ʷəx̌ʷnitkʷ (Okanagan Falls)",
+   "fullName": "sx̌ʷəx̌ʷnitkʷ Provincial Park (Okanagan Falls)",
+   "url": "https://bcparks.ca/sxwexwnitkw-park/",
+   "lat": 49.340862,
+   "lng": -119.58098,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648
+   ],
+   "maps": {
+    "-2147483466": "sx̌ʷəx̌ʷnitkʷ (Okanagan Falls)",
+    "-2147483465": "Sites 1-31"
+   }
+  },
+  {
+   "id": -2147483521,
+   "rootMapId": -2147483391,
+   "name": "Syringa",
+   "fullName": "Syringa Provincial Park",
+   "url": "https://bcparks.ca/syringa-park/",
+   "lat": 49.368215,
+   "lng": -117.907621,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648,
+    -2147483644
+   ],
+   "maps": {
+    "-2147483390": "Bighorn Campground",
+    "-2147483387": "Group Site",
+    "-2147483388": "RV Sites",
+    "-2147483389": "Main Campground",
+    "-2147483391": "Syringa"
+   }
+  },
+  {
+   "id": -2147483637,
+   "rootMapId": -2147483626,
+   "name": "Tā Ch'ilā [a.k.a. Boya Lake]",
+   "fullName": "Tā Ch'ilā Park [a.k.a. Boya Lake Park]",
+   "url": "https://bcparks.ca/ta-chila-park-aka-boya-lake-park/",
+   "lat": 59.38135,
+   "lng": -129.087736,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648
+   ],
+   "maps": {
+    "-2147483625": "Campground",
+    "-2147483626": "Tā Ch'ilā [a.k.a. Boya Lake]"
+   }
+  },
+  {
+   "id": -2147483520,
+   "rootMapId": -2147483386,
+   "name": "Taylor Arm",
+   "fullName": "Taylor Arm Provincial Park",
+   "url": "https://bcparks.ca/taylor-arm-park/",
+   "lat": 49.275631,
+   "lng": -125.046847,
+   "campsites": false,
+   "resourceCategoryIds": [
+    -2147483644
+   ],
+   "maps": {}
+  },
+  {
+   "id": -2147483519,
+   "rootMapId": -2147483385,
+   "name": "Ten Mile Lake",
+   "fullName": "Ten Mile Lake Provincial Park",
+   "url": "https://bcparks.ca/ten-mile-lake-park/",
+   "lat": 53.068781,
+   "lng": -122.443507,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648,
+    -2147483640
+   ],
+   "maps": {
+    "-2147483382": "Group Picnic Area",
+    "-2147483384": "Touring",
+    "-2147483383": "Lakeside",
+    "-2147483385": "Ten Mile Lake"
+   }
+  },
+  {
+   "id": -2147483518,
+   "rootMapId": -2147483339,
+   "name": "Top of the World",
+   "fullName": "Top of the World Provincial Park",
+   "url": "https://bcparks.ca/top-of-the-world-park/",
+   "lat": 49.850796,
+   "lng": -115.407804,
+   "campsites": false,
+   "resourceCategoryIds": [
+    -2147483641
+   ],
+   "maps": {}
+  },
+  {
+   "id": -2147483488,
+   "rootMapId": -2147483242,
+   "name": "Tribune Bay",
+   "fullName": "Tribune Bay Provincial Park",
+   "url": "https://bcparks.ca/tribune-bay-park/",
+   "lat": 49.528235,
+   "lng": -124.639173,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648,
+    -2147483645
+   ],
+   "maps": {
+    "-2147483242": "Tribune Bay"
+   }
+  },
+  {
+   "id": -2147483516,
+   "rootMapId": -2147483381,
+   "name": "Tweedsmuir South",
+   "fullName": "Tweedsmuir Provincial Park – South",
+   "url": "https://bcparks.ca/tweedsmuir-park/",
+   "lat": 52.631,
+   "lng": -125.971,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648,
+    -2147483641
+   ],
+   "maps": {
+    "-2147483338": "Tweedsmuir South Backcountry Registration",
+    "-2147483381": "Tweedsmuir South"
+   }
+  },
+  {
+   "id": -2147483515,
+   "rootMapId": -2147483378,
+   "name": "Tyhee Lake",
+   "fullName": "Tyhee Lake Provincial Park",
+   "url": "https://bcparks.ca/tyhee-lake-park/",
+   "lat": 54.706469,
+   "lng": -127.038423,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648,
+    -2147483644
+   ],
+   "maps": {
+    "-2147483378": "Tyhee Lake",
+    "-2147483377": "Campground"
+   }
+  },
+  {
+   "id": -2147483514,
+   "rootMapId": -2147483337,
+   "name": "Wallace Island Marine",
+   "fullName": "Wallace Island Marine Park",
+   "url": "https://bcparks.ca/wallace-island-marine-park/",
+   "lat": 48.942471,
+   "lng": -123.551578,
+   "campsites": false,
+   "resourceCategoryIds": [
+    -2147483641
+   ],
+   "maps": {}
+  },
+  {
+   "id": -2147483513,
+   "rootMapId": -2147483376,
+   "name": "Wasa Lake",
+   "fullName": "Wasa Lake Provincial Park",
+   "url": "https://bcparks.ca/wasa-lake-park/",
+   "lat": 49.780623,
+   "lng": -115.739369,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648
+   ],
+   "maps": {
+    "-2147483376": "Wasa Lake"
+   }
+  },
+  {
+   "id": -2147483492,
+   "rootMapId": -2147483265,
+   "name": "Wells Gray - Clearwater Lake & Falls Creek",
+   "fullName": "Wells Gray Provincial Park - Clearwater Lake & Falls Creek",
+   "url": "https://bcparks.ca/wells-gray-park/",
+   "lat": 52.197888,
+   "lng": -120.090161,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648,
+    -2147483641
+   ],
+   "maps": {
+    "-2147483373": "Clearwater Lake",
+    "-2147483372": "Falls Creek",
+    "-2147483336": "Wells Gray Clearwater Lake Backcountry Registration",
+    "-2147483265": "Clearwater Lake & Falls Creek"
+   }
+  },
+  {
+   "id": -2147483512,
+   "rootMapId": -2147483374,
+   "name": "Wells Gray - Mahood Lake",
+   "fullName": "Wells Gray Provincial Park - Mahood Lake",
+   "url": "https://bcparks.ca/wells-gray-park/",
+   "lat": 52.197888,
+   "lng": -120.090161,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648,
+    -2147483644
+   ],
+   "maps": {
+    "-2147483374": "Mahood Lake"
+   }
+  },
+  {
+   "id": -2147483511,
+   "rootMapId": -2147483335,
+   "name": "Wells Gray - Murtle Lake",
+   "fullName": "Wells Gray Provincial Park - Murtle Lake",
+   "url": "https://bcparks.ca/wells-gray-park/",
+   "lat": 52.197888,
+   "lng": -120.090161,
+   "campsites": false,
+   "resourceCategoryIds": [
+    -2147483641
+   ],
+   "maps": {}
+  },
+  {
+   "id": -2147483510,
+   "rootMapId": -2147483371,
+   "name": "West Lake",
+   "fullName": "West Lake Provincial Park",
+   "url": "https://bcparks.ca/west-lake-park/",
+   "lat": 53.736421,
+   "lng": -122.86078,
+   "campsites": false,
+   "resourceCategoryIds": [
+    -2147483640
+   ],
+   "maps": {}
+  },
+  {
+   "id": -2147483509,
+   "rootMapId": -2147483370,
+   "name": "Whiskers Point",
+   "fullName": "Whiskers Point Provincial Park",
+   "url": "https://bcparks.ca/whiskers-point-park/",
+   "lat": 54.906311,
+   "lng": -122.935609,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648
+   ],
+   "maps": {
+    "-2147483369": "Sites 1-59",
+    "-2147483370": "Whiskers Point"
+   }
+  },
+  {
+   "id": -2147483508,
+   "rootMapId": -2147483334,
+   "name": "Whiteswan Lake",
+   "fullName": "Whiteswan Lake Provincial Park",
+   "url": "https://bcparks.ca/whiteswan-lake-park/",
+   "lat": 50.140471,
+   "lng": -115.49763,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648,
+    -2147483641
+   ],
+   "maps": {
+    "-2147483237": "Cave Creek Campground",
+    "-2147483334": "Whiteswan Lake",
+    "-2147483240": "Home Basin Campground",
+    "-2147483241": "Alces Lake Campground",
+    "-2147483239": "Packrat Point Campground",
+    "-2147483238": "White River Campground"
+   }
+  },
+  {
+   "id": -2147483500,
+   "rootMapId": -2147483310,
+   "name": "Yahk",
+   "fullName": "Yahk Provincial Park",
+   "url": "https://bcparks.ca/yahk-park/",
+   "lat": 49.0804799999999,
+   "lng": -116.095861,
+   "campsites": true,
+   "resourceCategoryIds": [
+    -2147483648
+   ],
+   "maps": {
+    "-2147483310": "Yahk"
+   }
+  }
+ ]
+}
