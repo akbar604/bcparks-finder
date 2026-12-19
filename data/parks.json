@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-11T17:14:57.666Z",
+ "builtAt": "2026-12-19T01:47:15.413Z",
  "parks": [
   {
    "id": -2147483648,
@@ -2109,9 +2109,9 @@
     -2147483644
    ],
    "maps": {
-    "-2147483396": "Croteau Lake",
-    "-2147483397": "Ralph River Campground",
+    "-2147483232": "Group",
     "-2147483399": "Strathcona",
+    "-2147483397": "Ralph River Campground",
     "-2147483398": "Buttle Lake Campground"
    }
   },
