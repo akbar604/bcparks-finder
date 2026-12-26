@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-19T01:47:15.413Z",
+ "builtAt": "2026-12-26T06:21:11.064Z",
  "parks": [
   {
    "id": -2147483648,
@@ -2110,9 +2110,9 @@
    ],
    "maps": {
     "-2147483232": "Group",
-    "-2147483399": "Strathcona",
+    "-2147483398": "Buttle Lake Campground",
     "-2147483397": "Ralph River Campground",
-    "-2147483398": "Buttle Lake Campground"
+    "-2147483399": "Strathcona"
    }
   },
   {
